@@ -1,0 +1,7 @@
+C:\Users\Kim Jean\source\repos\Prelim Exam Display Countdown - BSIT2D\bin\Debug\Prelim Exam Display Countdown - BSIT2D.exe.config
+C:\Users\Kim Jean\source\repos\Prelim Exam Display Countdown - BSIT2D\bin\Debug\Prelim Exam Display Countdown - BSIT2D.exe
+C:\Users\Kim Jean\source\repos\Prelim Exam Display Countdown - BSIT2D\bin\Debug\Prelim Exam Display Countdown - BSIT2D.pdb
+C:\Users\Kim Jean\source\repos\Prelim Exam Display Countdown - BSIT2D\obj\Debug\Prelim Exam Display Countdown - BSIT2D.csproj.AssemblyReference.cache
+C:\Users\Kim Jean\source\repos\Prelim Exam Display Countdown - BSIT2D\obj\Debug\Prelim Exam Display Countdown - BSIT2D.csproj.CoreCompileInputs.cache
+C:\Users\Kim Jean\source\repos\Prelim Exam Display Countdown - BSIT2D\obj\Debug\Prelim Exam Display Countdown - BSIT2D.exe
+C:\Users\Kim Jean\source\repos\Prelim Exam Display Countdown - BSIT2D\obj\Debug\Prelim Exam Display Countdown - BSIT2D.pdb
